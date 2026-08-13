@@ -18,6 +18,8 @@ A multi-page e-commerce front-end for a stationery store ("raSTATION"), featurin
 - HTML, CSS, JavaScript (vanilla, no frameworks)
 - Browser localStorage for cart persistence
 
+## Live Demo
+https://ragini205.github.io/rastation-ecommerce-ui/
 
 ## Screenshots
 ![homepage 1](images/image-1.png)
