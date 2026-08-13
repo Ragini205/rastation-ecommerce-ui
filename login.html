@@ -1,0 +1,98 @@
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            display: block;
+            justify-content: center;
+            align-items: center;
+        }
+        form {
+            background-color: #80CBC4;
+            border: 2px solid #26A69A;
+            border-radius: 8px;
+            padding: 20px;
+            width: 100%;
+            max-width: 400px;
+            color: #333; 
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            text-align: left;
+        }
+        input[type="text"],
+        textarea,
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-right: 10px;
+            border-radius: 4px;
+            border: 1px solid #26A69A;
+        }
+        input[type="radio"] {
+            margin: 5px;
+        }
+        input[type="checkbox"] {
+            margin: 5px;
+        }
+        input[type="submit"] {
+            background-color: #26A69A;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        input[type="submit"]:hover {
+            background-color: #00796B;
+        }
+        /* Responsive design */
+        @media (max-width: 500px) {
+            form {
+                padding: 20px;
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p id="t"></p>
+    <script style="text-align:top;">
+        let name = prompt("Enter your name: ", "Friend");
+        if (name) {
+            document.getElementById("t").innerHTML = "Hello, " + name + "!";
+        }
+        function fun(){
+	if (!name.value || !pass.value || !add.value || !rate.value || !update.value) {
+                alert("Please fill out all the fields.");
+            } else {
+                alert("Your Form has been Submitted!");
+            }
+        }
+    </script>
+<h2 style="font-family: 'Indie Flower', cursive;">Login Form</h2>
+    <center><form>
+        <label for="name"><b>Enter your full name: </b></label><input type="text" name="name" placeholder="Your Name!" required>
+        <label for="pass"><b>Password: </b></label><input type="password" id="pss" name="pass" placeholder="enter a unique password!" required>
+        <label><b>Select Gender:</b></label>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label for="add"><b>Enter your address: </b></label><textarea id="add" name="add" rows="4" cols="50" placeholder="Your landmark is must!" required></textarea>
+        <label for="rate"><b>Rate our website: </b></label>
+        <select name="rate">
+            <option value="excellent">Excellent</option>
+            <option value="average">Average</option>
+            <option value="good">Good</option>
+            <option value="ok-ok">ok-ok</option>
+        </select><br>
+        <label for="update"><b>Want our next updates on: </b></label>
+        <label><input type="checkbox" name="update" value="Whatsapp"> Whatsapp</label>
+        <label><input type="checkbox" name="update" value="Email"> Email</label>
+        <label><input type="checkbox" name="update" value="Instagram"> Instagram</label><br>
+        <input type="submit" value="Submit" onclick="fun()">
+    </form></center>
+</body>
+</html>
