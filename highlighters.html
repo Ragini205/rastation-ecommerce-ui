@@ -1,133 +1,201 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying highlighters&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius:30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen;
-                            color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying highlighters&#128516</title>
+    <!-- Linking your clean external stylesheet file -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://i.etsystatic.com/13515920/r/il/50238f/2161667185/il_1588xN.2161667185_912f.jpg" height="210" width="230"></center>
-<p><h3>Cute Panda Cat Mini Highlighter </h3><br>
- Price <b>Rs 744/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>Cute Essentials</li>
-<li>Set of 6!</li>
-<li>Multicolour</li></p>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout Matching All Other Sub-pages -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<center><button onclick="addToCart('Cute Panda Cat Mini Highlighter', 744)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://kidzcorner.in/wp-content/uploads/2023/10/Ice-Cream-Highlighter-2.jpg" width=250" height="210" width="220"></center>
-<p><h3> Ice Cream Popsicle Shape	 
- Highlighters  </h3><br>
- Price<b> Rs 150/-</b>
- <b> Highlights:-</b>
+    <!-- Grid Container Framework Structure -->
+    <div class="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://i.etsystatic.com/13515920/r/il/50238f/2161667185/il_1588xN.2161667185_912f.jpg" alt="Cute Panda Cat Mini Highlighter">
+            </div>
+            <div class="product-info">
+                <h3>Cute Panda Cat Mini Highlighter</h3>
+                <p class="price">Price: <b>Rs 744/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Cute Essentials</li>
+                    <li>Set of 6!</li>
+                    <li>Multicolour</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Cute Panda Cat Mini Highlighter', 744)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Set Of 6 Pastel Shades</li>
-<li>Grip Marker Pen</li>
-<li>Material: Plastic</li></p>
-<center><button onclick="addToCart('Ice Cream Popsicle Shape Highlighters', 150)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://i.etsystatic.com/36783923/r/il/e6d71e/4994885323/il_1588xN.4994885323_ea8q.jpg" height="220" width="250"></center>
-<p><h3> Macaron Highlighters Stationary   </h3><br>
- Price<b> Rs 481/- </b>
- <b> Highlights:-</b>
+        <!-- Product 2 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://kidzcorner.in/wp-content/uploads/2023/10/Ice-Cream-Highlighter-2.jpg" alt="Ice Cream Popsicle Shape Highlighters">
+            </div>
+            <div class="product-info">
+                <h3>Ice Cream Popsicle Shape Highlighters</h3>
+                <p class="price">Price: <b>Rs 150/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Set Of 6 Pastel Shades</li>
+                    <li>Grip Marker Pen</li>
+                    <li>Material: Plastic</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Ice Cream Popsicle Shape Highlighters', 150)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Morandi Marker</li>
-<li>Pastel Marker & Highlighter</li>
-<li>Dual Ended Pens Marker</li></p>
-<center><button onclick="addToCart('Macaron Highlighters Stationary', 481)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://i.etsystatic.com/18882223/r/il/9fd598/6577293211/il_1588xN.6577293211_5tb3.jpg" height="210" width="250"></center>
-<p><h3> Prism Gradient Color Highlighter  </h3><br>
- Price <b>Rs 716/-</b>
- <b> Highlights:-</b>
+        <!-- Product 3 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://i.etsystatic.com/36783923/r/il/e6d71e/4994885323/il_1588xN.4994885323_ea8q.jpg" alt="Macaron Highlighters Stationary">
+            </div>
+            <div class="product-info">
+                <h3>Macaron Highlighters Stationary</h3>
+                <p class="price">Price: <b>Rs 481/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Morandi Marker</li>
+                    <li>Pastel Marker & Highlighter</li>
+                    <li>Dual Ended Pens Marker</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Macaron Highlighters Stationary', 481)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Aesthetic Cute</li>
-<li> Brilliant Colours</li>
-<li>Drawing Pens</li></p>
-<center><button onclick="addToCart('Prism Gradient Color Highlighter', 716)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
+        <!-- Product 4 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://i.etsystatic.com/18882223/r/il/9fd598/6577293211/il_1588xN.6577293211_5tb3.jpg" alt="Prism Gradient Color Highlighter">
+            </div>
+            <div class="product-info">
+                <h3>Prism Gradient Color Highlighter</h3>
+                <p class="price">Price: <b>Rs 716/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Aesthetic Cute</li>
+                    <li>Brilliant Colours</li>
+                    <li>Drawing Pens</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Prism Gradient Color Highlighter', 716)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<div class="inline-div">
-<center><img src="https://i.etsystatic.com/7615854/r/il/e2d22d/6582105945/il_1588xN.6582105945_doyz.jpg" height="240" width="240"></center>
-<p><h3> 12-Color Glitter Highlighters    </h3><br>
- Price <b>Rs 1500/-</b>
- <b> Highlights:-</b>
+        <!-- Product 5 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://i.etsystatic.com/7615854/r/il/e2d22d/6582105945/il_1588xN.6582105945_doyz.jpg" alt="12-Color Glitter Highlighters">
+            </div>
+            <div class="product-info">
+                <h3>12-Color Glitter Highlighters</h3>
+                <p class="price">Price: <b>Rs 1500/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Eye-Friendly Sparkle Pens</li>
+                    <li>Pastel, Warm, and Cool Tones</li>
+                    <li>Easy-Grip</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('12-Color Glitter Highlighters', 1500)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Eye-Friendly Sparkle Pens</li>
-<li>Pastel, Warm, and Cool Tones</li>
-<li>Easy-Grip</li></p>
-<center><button onclick="addToCart('12-Color Glitter Highlighters', 1500)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://www.tinyminymo.com/cdn/shop/products/Carrot-shaped-Pastel-Highlighters.jpg?v=1677151262&width=900" height="240" width="240"></center>
-<p><h3> Carrot Shaped Pastel Highlighters  </h3><br>
- Price <b>Rs 250/-</b>
- <b> Highlights:-</b>
+        <!-- Product 6 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://www.tinyminymo.com/cdn/shop/products/Carrot-shaped-Pastel-Highlighters.jpg?v=1677151262&width=900" alt="Carrot Shaped Pastel Highlighters">
+            </div>
+            <div class="product-info">
+                <h3>Carrot Shaped Pastel Highlighters</h3>
+                <p class="price">Price: <b>Rs 250/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Material: Plastic</li>
+                    <li>Set of 6</li>
+                    <li>Age Range: Adult</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Carrot Shaped Pastel Highlighters', 250)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Material: Plastic</li>
-<li>Set of 6</li>
-<li>Age Range: Adult</li></p>
-<center><button onclick="addToCart('Carrot Shaped Pastel Highlighters', 250)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323801911/SX/SC/WF/187302711/quirky-cute-pastel-candy-theme-double-tip-highlighters-pen-1000x1000.jpg" height="240" width="240"></center>
-<p><h3> cute Pastel Candy Highlighters   </h3><br>
- Price<b> Rs 120/- </b>
- <b> Highlights:-</b>
+        <!-- Product 7 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2023/7/323801911/SX/SC/WF/187302711/quirky-cute-pastel-candy-theme-double-tip-highlighters-pen-1000x1000.jpg" alt="cute Pastel Candy Highlighters">
+            </div>
+            <div class="product-info">
+                <h3>cute Pastel Candy Highlighters</h3>
+                <p class="price">Price: <b>Rs 120/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Double Tip</li>
+                    <li>Set Of 6 Different Colours</li>
+                    <li>Great gifting option</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('cute Pastel Candy Highlighters', 120)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Double Tip</li>
-<li>Set Of 6 Different Colours</li>
-<li>gifting option</li></p>
-<center><button onclick="addToCart('cute Pastel Candy Highlighters', 120)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/71EukKMogcL.SS700.jpg" height="250" width="240"></center>
-<p><h3> 6Pcs Cute Highlighters	       </h3><br>
- Price <b>Rs 1850/-</b>
- <b> Highlights:-</b>
+        <!-- Product 8 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/71EukKMogcL.SS700.jpg" alt="6Pcs Cute Highlighters">
+            </div>
+            <div class="product-info">
+                <h3>6Pcs Cute Highlighters</h3>
+                <p class="price">Price: <b>Rs 1850/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Aesthetic Highlighters</li>
+                    <li>Retractable Highlighters</li>
+                    <li>Markers for Students Gift</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('6Pcs Cute Highlighters', 1850)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Aesthetic Highlighters</li>
-<li>Retractable Highlighters</li>
-<li>Markers for Students Gift</li></p>
-<center><button onclick="addToCart('6Pcs Cute Highlighters', 1850)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+    </div>
 </body>
 </html>

@@ -1,198 +1,299 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying school supplies&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius:30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen;
-                            color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying school supplies&#128516</title>
+    <!-- External stylesheet linkage -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQwWX3SOH37znUJKG3X1KHynYEztzPXHlJtFT-su-tOUOLg8TEaCanA1M0eVMYBe_L9bK4waB8mFPtgpNH7GlmIyb9-DlFl7q296agA-5YQnIUw25YAUv7gzA&usqp=CAE" height="220" width="230"></center>
-<p><h3> MUJI Cellophane Tape (White) </h3><br>
- Price <b>Rs 100/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>Cellophane Tape Stationery</li>
-<li>Perfect for Universal occasion</li>
-<li>Easy To Use</li>
-<li>With easy to cut mahine</li></p>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<center><button onclick="addToCart('MUJI Cellophane Tape (White)', 100)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://topperskit.com/cdn/shop/files/196_06bc7f83-4aca-4f1f-a90a-64e2b0ce0232.jpg?v=1706021111&width=600" height="220" width="220"></center>
-<p><h3> Doms C3 Prep School Kit (Pack Of 1) </h3><br>
- Price<b> Rs 15/-</b>
- <b> Highlights:-</b>
+    <!-- Fixed Grid & Card Block Container -->
+    <div class="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://filebroker-cdn.lazada.sg/kf/S1914ade718b84a5bb6f24bab856eb489j.jpg">
+            </div>
+            <div class="product-info">
+                <h3>MUJI Cellophane Tape (White)</h3>
+                <p class="price">Price: <b>Rs 100/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Cellophane Tape Stationery</li>
+                    <li>Perfect for Universal occasion</li>
+                    <li>Easy To Use</li>
+                    <li>With easy to cut mahine</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('MUJI Cellophane Tape (White)', 100)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Inside 1 Pencil,1 Scale,1 Eraser and
-1 Sharpener</li>
-<li> non-toxic, high-quality items</li>
-<li>dark and neat writing</li>
-<li>comfortable grip for young hands</li></p>
-<center><button onclick="addToCart('Doms C3 Prep School Kit', 15)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSEht2LN-JKsSFqWzidTOc3j3FRhT-OMm0uF-k4gwb4yKigFSfgKfEZJ4Sv9XzmxQ4OKR8mFhbCyT4ezvD_WPbaXiGRIoBn9s6_Lh7ACYt4GxsQZpFBMLFap8OZ&usqp=CAE" height="210" width="190"></center>
-<p><h3> Deli School & Drawing Kit </h3><br>
- Price<b> Rs 200/- </b>
- <b> Highlights:-</b>
+        <!-- Product 2 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://topperskit.com/cdn/shop/files/196_06bc7f83-4aca-4f1f-a90a-64e2b0ce0232.jpg?v=1706021111&width=600">
+            </div>
+            <div class="product-info">
+                <h3>Doms C3 Prep School Kit (Pack Of 1)</h3>
+                <p class="price">Price: <b>Rs 15/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Inside 1 Pencil,1 Scale,1 Eraser and 1 Sharpener</li>
+                    <li>non-toxic, high-quality items</li>
+                    <li>dark and neat writing</li>
+                    <li>comfortable grip for young hands</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Doms C3 Prep School Kit', 15)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>kit contains:1 Eraser, 1 Sharpener,  
- 1 Ruler, 1 Pencil, 1 9g Glue Stick, 12
- Colour Wax Crayons, 12 Colour Pencils, 
- 40 Pages Drawing Book</li>
-<li>combination kit to satisfy your kids</li>
-<li>Durable kit with attractive packaging </li></p>
+        <!-- Product 3 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSEht2LN-JKsSFqWzidTOc3j3FRhT-OMm0uF-k4gwb4yKigFSfgKfEZJ4Sv9XzmxQ4OKR8mFhbCyT4ezvD_WPbaXiGRIoBn9s6_Lh7ACYt4GxsQZpFBMLFap8OZ&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>Deli School & Drawing Kit</h3>
+                <p class="price">Price: <b>Rs 200/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>kit contains:1 Eraser, 1 Sharpener, 1 Ruler, 1 Pencil, 1 9g Glue Stick, 12 Colour Wax Crayons, 12 Colour Pencils, 40 Pages Drawing Book</li>
+                    <li>combination kit to satisfy your kids</li>
+                    <li>Durable kit with attractive packaging</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Deli School & Drawing Kit', 200)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<center><button onclick="addToCart('Deli School & Drawing Kit', 200)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSpRG2Ff7jIHJgBsLGYvjbsDh1p45QO1OSS26zIzN6lmt7XwedVNhqaDAnCqwfqt9FtywnNtXDwJOI_Jcm1WqMV9JRZlkWCMcBmwMub-mKHIjGBBGYJiVgB&usqp=CAE" height="240" width="210"></center>
-<p><h3> Camlin Scholar Pro Geometry Box </h3><br>
- Price <b>Rs 350/-</b>
- <b> Highlights:-</b>
+        <!-- Product 4 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSpRG2Ff7jIHJgBsLGYvjbsDh1p45QO1OSS26zIzN6lmt7XwedVNhqaDAnCqwfqt9FtywnNtXDwJOI_Jcm1WqMV9JRZlkWCMcBmwMub-mKHIjGBBGYJiVgB&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>Camlin Scholar Pro Geometry Box</h3>
+                <p class="price">Price: <b>Rs 350/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Premium Geometry Box Kit</li>
+                    <li>12-Piece Set</li>
+                    <li>Ideal for Learning and Precision</li>
+                    <li>Stylish Design</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Camlin Scholar Pro Geometry Box', 350)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Premium Geometry Box Kit</li>
-<li>12-Piece Set</li>
-<li>Ideal for Learning and Precision</li>
-<li>Stylish Design</li></p>
-<center><button onclick="addToCart('Camlin Scholar Pro Geometry Box', 350)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
+        <!-- Product 5 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTOiM-6g-1TUg_2LtvPSD-cU01bJ64widoSKIkUpMHCIl5VZJdYix5728lfFggNmyX4i6Q-y_W0SwtGEc4mNmEjJkryU6D0IYs1LffdOURdOJrisFr43_r6&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>DOMS MODELLING CLAY 12 SHADES</h3>
+                <p class="price">Price: <b>Rs 99/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Multicolor</li>
+                    <li>Superior mixing quality</li>
+                    <li>Can be squeezed and stretched</li>
+                    <li>Can be shaped using moulding toys</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('DOMS MODELLING CLAY 12 SHADES', 99)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTOiM-6g-1TUg_2LtvPSD-cU01bJ64widoSKIkUpMHCIl5VZJdYix5728lfFggNmyX4i6Q-y_W0SwtGEc4mNmEjJkryU6D0IYs1LffdOURdOJrisFr43_r6&usqp=CAE" height="250" width="250"></center>
-<p><h3> DOMS MODELLING CLAY 12 SHADES </h3><br>
- Price <b>Rs 99/-</b>
- <b> Highlights:-</b>
+        <!-- Product 6 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRe-D8C91ySgcnFohgGd356rF-SYCoLAVxaT6fbWkw3j9Xcefmcl6rrTyg6mfJjdQw3lyasfAcgp2JVfJN7jvo8W8mJ2nciSeqpNqjpUdk66GA2Rv4IieP7xw&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>Kangaro Desk Essentials HS-45P Metal Stapler</h3>
+                <p class="price">Price: <b>Rs 120/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Standard Stapler with Quick Loading Mechanism</li>
+                    <li>Sturdy & Durable for Long Time Use</li>
+                    <li>Pack of 1</li>
+                    <li>One Stripe Having 50 Staples Of 24/6</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Kangaro Desk Essentials HS-45P All Metal Stapler', 120)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Multicolor</li>
-<li>Superior mixing quality</li>
-<li>Can be squeezed and stretched</li>
-<li>Can be shaped using moulding toys</li></p>
-<center><button onclick="addToCart('DOMS MODELLING CLAY 12 SHADES', 99)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRe-D8C91ySgcnFohgGd356rF-SYCoLAVxaT6fbWkw3j9Xcefmcl6rrTyg6mfJjdQw3lyasfAcgp2JVfJN7jvo8W8mJ2nciSeqpNqjpUdk66GA2Rv4IieP7xw&usqp=CAE" height="220" width="190"></center>
-<p><h3> Kangaro Desk Essentials HS-45P Metal 
-Stapler </h3><br>
- Price <b>Rs 120/-</b>
- <b> Highlights:-</b>
+        <!-- Product 7 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR6u-Mi6zfCyNOea4uZ28IbpEiuW7QYZ6-b5Tv0SSW0qaVmTjX6s0IodoJuEIgn0zUf1Te5fpgSNDihqiUcJVYLncmokjx-MiBDqAfPaob5jA5ajhDSpdpU&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>Fevistik Glue Stik(Pack of 2)</h3>
+                <p class="price">Price: <b>Rs 39/-</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Ready to use</li>
+                    <li>fast drying</li>
+                    <li>smooth application</li>
+                    <li>Rotateable bottom</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Fevistik Glue Stik(Pack of 2)', 39)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Standard Stapler with Quick Loading 
- Mechanism </li>
-<li>Sturdy & Durable for Long Time Use</li>
-<li>Pack of 1 </li>
-<li>One Stripe Having 50 Staples Of 24/6</li></p>
-<center><button onclick="addToCart('Kangaro Desk Essentials HS-45P All Metal Stapler', 120)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR6u-Mi6zfCyNOea4uZ28IbpEiuW7QYZ6-b5Tv0SSW0qaVmTjX6s0IodoJuEIgn0zUf1Te5fpgSNDihqiUcJVYLncmokjx-MiBDqAfPaob5jA5ajhDSpdpU&usqp=CAE" height="250" width="200"></center>
-<p><h3> Fevistik Glue Stik(Pack of 2) </h3><br>
- Price<b> Rs 39/- </b>
- <b> Highlights:-</b>
+        <!-- Product 8 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/91O5ediePdL._SX679_.jpg">
+            </div>
+            <div class="product-info">
+                <h3>MDF Board Sheets for Art & Craft</h3>
+                <p class="price">Price: <b>Rs 25/- each</b></p><br>
+                <b>Highlights:</b>
+                <ul>
+                    <li>Square Shape</li>
+                    <li>2.5mm Thickness</li>
+                    <li>also can be punched a hole and hang them up</li>
+                    <li>Size 6 x 6 Inch</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('MDF Board Sheets for Art & Craft', 25)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Ready to use</li>
-<li>fast drying</li>
-<li>smooth application</li>
-<li>Rotateable bottom</li></p>
-<center><button onclick="addToCart('Fevistik Glue Stik(Pack of 2)', 39)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR44qT0DqGy3txf8eD4Sd9ea5mDAvgwLoLCnrWTHK8lcWApxzKtI9ud4orVNu43-2UZFUreD5KgJvGbrUy_NI3obad5NTFILYzBp-rTs5KQYp3Fku3FEEcI2Q&usqp=CAE" height="250" width="220"></center>
-<p><h3> MDF Board Sheets for Art & Craft </h3><br>
- Price <b>Rs 25/-</b> each
- <b> Highlights:-</b>
-
-<li>Square Shape</li>
-<li>2.5mm Thickness</li>
-<li> also can be punched a hole and 
- hang them up</li>
-<li>Size 6 x 6 Inch</li></p>
-<center><button onclick="addToCart('MDF Board Sheets for Art & Craft', 25)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-
-<div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRZ1wYnDyyWFVmixdI-Rgq0DQFIpQZHX9D8R9zt8AdAsRktDvL4yiIXYj0Y5zJHI9UbxwgQ_w4idFBmyBHG3d-Z43c5kOiNcNDQrFMxv7o&usqp=CAE" height="250" width="200"></center>
-<p><h3> Glitter foam sheet(Pack of 10) </h3><br>
- Price<b> Rs 165/- </b>
- <b> Highlights:-</b>
-
-<li>10 Different Color</li>
-<li>A4 Size</li>
-<li>creative</li>
-<li>Acid-Free</li>
-<li>Easy to Cut with Scissors</li></p>
-<center><button onclick="addToCart('Glitter foam sheet(Pack of 10)', 165)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://www.jiomart.com/images/product/original/rvvu6jqo9n/festiko-decoration-craft-paper-decoration-ribbon-set-200-cm-x-3-cm-multicolour-pack-of-12-product-images-orvvu6jqo9n-p597802910-0-202301240618.jpg?im=Resize=(420,420)" height="230" width="200"></center>
-<p><h3> Festiko Decoration Craft Paper  
- (Pack of 12) </h3><br>
- Price<b> Rs 200/- </b>
- <b> Highlights:-</b>
-
-<li>Colour: Multicolour</li>
-<li>Size: 200 Cm X 3 Cm</li>
-<li>creative</li>
-<li>Decoration Ribbon Set</li>
-<li>Easy to Cut with Scissors</li></p>
-<center><button onclick="addToCart('Festiko Decoration Craft Paper(12)', 200)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS6829jV8F6-MmknnEQuTaQzD5ylHFDhGOBnYSp9irIjGj8HJo0qUTHB-x29-qc40YqPzE7MZLDKgNb6ygHYRNfUotQ14bQ9VMbRu8u0zE&usqp=CAE" height="250" width="200"></center>
-<p><h3>  2 in 1 Pen Cutter with Mini Folding 
- Scissor </h3><br>
- Price<b> Rs 279/- </b>
- <b> Highlights:-</b>
-
-<li>Creative Multifunction Foldable Scissors </li>
-<li>Smooth and effortless cutting</li>
-<li>creative</li>
-<li>With a safety cap</li>
-<li>Easily fit in your pocket</li></p>
-<center><button onclick="addToCart('2 in 1 Pen Cutter with Mini Folding Scissor', 279)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQC9c0bwSp-qx58-XrVEFRO1v21jZrqJninCgqziLg5llorjDkpUAaikcWmY_RoAS_Ilqk7AJyinBdKknUQKHtTR2KSl1eKkgILv-BBx2Bm&usqp=CAE" height="250" width="200"></center>
-<p><h3> Multicolor Design Paper Tape   </h3><br>
- Price<b> Rs 165/- </b>
- <b> Highlights:-</b>
-
-<li>Multicolor Flower Design</li>
-<li>Quantity Is 6 Tapes</li>
-<li>creative</li>
-<li>Acid-Free</li>
-<li>Drafting Tape</li></p>
-<center><button onclick="addToCart('Multicolor Design Paper Tape', 165)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+        <!-- Product 9 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRZ1wYnDyyWFVmixdI-Rgq0DQFIpQZHX9D8R9zt8AdAsRktDvL4yiIXYj0Y5zJHI9UbxwgQ_w4idFBmyBHG3d-Z43c5kOiNcNDQrFMxv7o&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>Glitter foam sheet(Pack of 10)</h3>
+                <p class="price">Price: <b> Rs 165/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>10 Different Color</li>
+                    <li>A4 Size</li>
+                    <li>creative</li>
+                    <li>Acid-Free</li>
+                    <li>Easy to Cut with Scissors</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Glitter foam sheet(Pack of 10)', 165)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 10-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/71yQ6yS3r4L._SX679_.jpg">
+            </div>
+            <div class="product-info">
+                <h3> Festiko Decoration Craft Paper (Pack of 12)</h3>
+                <p class="price" Price: <b>Rs 200/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>Colour: Multicolour</li>
+                    <li>Size: 200 Cm X 3 Cm</li>
+                    <li>creative</li>
+                    <li>Decoration Ribbon Set</li>
+                    <li>Easy to Cut with Scissors</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Festiko Decoration Craft Paper(12)', 200)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 11-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS6829jV8F6-MmknnEQuTaQzD5ylHFDhGOBnYSp9irIjGj8HJo0qUTHB-x29-qc40YqPzE7MZLDKgNb6ygHYRNfUotQ14bQ9VMbRu8u0zE&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3>  2 in 1 Pen Cutter with Mini Folding Scissor </h3>
+                <p class="price">Price: <b> Rs 279/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>Creative Multifunction Foldable Scissors </li>
+                    <li>Smooth and effortless cutting</li>
+                    <li>creative</li>
+                    <li>With a safety cap</li>
+                    <li>Easily fit in your pocket</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('2 in 1 Pen Cutter with Mini Folding Scissor', 279)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 12-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://ae01.alicdn.com/kf/HTB1OlBct5OYBuNjSsD4q6zSkFXak/24-Rolls-Washi-Tape-Set-Paper-Masking-Tapes-Colorful-Decorative-Adhesive-Tape-DIY-Scrapbook-Sticker-Kids.jpg">
+            </div>
+            <div class="product-info">
+                <h3> Multicolor Design Paper Tape   </h3>
+                <p class="price">Price: <b> Rs 165/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>Multicolor Flower Design</li>
+                    <li>Quantity Is 6 Tapes</li>
+                    <li>creative</li>
+                    <li>Acid-Free</li>
+                    <li>Drafting Tape</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Multicolor Design Paper Tape', 165)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

@@ -1,87 +1,267 @@
-*{
+/* --- GLOBAL RESET & REWRITES --- */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family:'Quicksand',Libre Baskerville, Georgia,ursive;
-    font-size: 18px;
 }
-body{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-.header{
-    height: 80px;
-    width: 70%;
-    background-color: rgb(2, 169, 169);
-    border-radius: 3px;
-    margin: 30px 0px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 30px;
-}
-.header .logo{
-    font-size: 30px;
-    font-weight: bold;
-    color: white;
-}
-.cart{
-    display: flex;
-    background-color: white;
-    justify-content: space-between;
-    align-items: center;
-    padding: 7px 10px;
-    border-radius: 3px;
-    width: 80px;
-    color: rgb(2, 169, 169);
-}
-.fa {
-    color: rgb(2, 169, 169);
-}
-.cart p{
-    height: 22px;
-    width: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 22px;
-    background-color: rgb(2, 169, 169);
-    color: white;
-}
-.container{
-    display:flex;
-    width: 70%;
-    margin-bottom: 30px;
-}
-#root{
-    width: 60%;
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    grid-gap:20px;
-}
-.sidebar{
-    width: 40%;
-    border-radius: 5px;
-    background-color: beige;
-    margin-left: 20px;
+
+/* Importing a modern, clean e-commerce font family */
+@import url('https://googleapis.com');
+
+body {
+    background-color: #FFFAF0;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     padding: 15px;
-    text-align: center;
-}
-.head {
-    background-color: rgb(2, 169, 169);
-    border-radius: 3px;
-    height: 40px; padding: 10px;
-    margin-bottom: 20px;
-    color: white;
     display: flex;
+    flex-direction: column;
     align-items: center;
+    color: #2D3748;
 }
-.foot{
+
+h1 {
+    font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
+    font-size: 2.2rem;
+    color: teal;
+    margin-bottom: 5px;
+    text-align: center;
+    font-weight: 700;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #A4D9D0;
+    margin: 12px 0;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* --- NAVBAR STYLING --- */
+.responsive-navbar {
     display: flex;
     justify-content: space-between;
-    margin: 20px 0px;
-    padding: 10px 0px;
-    border-top: 1px solid #333;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px 15px;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.logo-link {
+        display: flex;
+        align-items: center;
+        max-width: 60%; 
+    }
+
+    .logo-link img {
+        height: auto;
+        max-height: 50px; 
+        width: 100%;      
+        max-width: 300px; 
+        object-fit: contain;
+    }
+     .logo-link img:hover {
+        transform: scale(1.08);
+    }
+
+.nav-icons {
+        display: flex;
+        gap: 18px; 
+        align-items: center;
+    }
+
+    .nav-icons img {
+        height: 38px; 
+        width: auto;
+        transition: transform 0.2s ease;
+    }
+
+    .nav-icons img:hover {
+        transform: scale(1.08);
+    }
+
+/* --- MAIN PRODUCT GRID --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 15px auto;
+}
+
+/* --- INDIVIDUAL PRODUCT CARDS --- */
+.inline-div {
+    background-color: #daf4ef;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    min-height: 440px; /* Enhanced baseline spacing layout framework */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inline-div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.img-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 140px; 
+    margin-bottom: 12px;
+    border-radius: 12px;
+    background-color: white; /* Clean paper background container for thumbnail cuts */
+    padding: 8px;
+}
+
+.img-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* --- FIXED PRODUCT DETAILS STRUCTURING --- */
+.product-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 12px;
+}
+
+.product-info h3 {
+    font-size: 0.95rem; 
+    color: #1A202C;
+    line-height: 1.4;
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 2.8rem; /* Uniform block dimension prevents text structural misalignment */
+}
+
+.product-info .price {
+    font-size: 0.95rem;
+    color: #2C5282; /* Professional contrasting dark blue format */
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.product-info .price b {
+    font-weight: 700;
+    color: #2D3748;
+}
+
+.product-info .highlight-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #718096;
+    margin-bottom: 4px;
+}
+
+.product-info ul {
+    padding-left: 16px;
+    margin-bottom: 0;
+}
+
+.product-info li {
+    font-size: 0.85rem;
+    color: #4A5568;
+    margin-bottom: 3px;
+    line-height: 1.3;
+}
+
+/* --- ACTION BUTTON GROUPS --- */
+.btn-group {
+    display: flex;
+    gap: 8px;
+    flex-direction: column; 
+    width: 100%; 
+    margin-top: auto;
+}
+
+button {
+    
+    border-radius: 10px;
+    height: 38px;
+    width: 100%;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Visual color variance for standard marketplace hierarchies */
+button:nth-child(1) {
+    background-color: #20B2AA; /* Clean light sea green anchor */
+    color: white;
+}
+
+button:nth-child(1):hover {
+    background-color: #1c9c95;
+}
+
+button:nth-child(2) {
+    background-color: transparent;
+    border: 1.5px solid #20B2AA;
+    color: #20B2AA;
+}
+
+button:nth-child(2):hover {
+    background-color: #20B2AA;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* --- MEDIA QUERIES FOR LARGER TABLETS & DESKTOPS --- */
+@media (min-width: 650px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 20px;
+    }
+    .inline-div {
+        min-height: 460px;
+    }
+    .img-container {
+        height: 160px;
+    }
+    .btn-group {
+        flex-direction: row; 
+    }
+    button {
+        height: 40px;
+    }
+}
+
+@media (min-width: 950px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr); 
+        gap: 24px;
+    }
+    .inline-div {
+        min-height: 480px;
+        padding: 20px;
+    }
+    .img-container {
+        height: 180px;
+    }
+    .product-info h3 {
+        font-size: 1.05rem;
+        height: 3rem;
+    }
 }

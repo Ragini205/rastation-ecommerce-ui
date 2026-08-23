@@ -1,87 +1,352 @@
+<!DOCTYPE html>
 <html>
 <head>
- <script src="addto.js"></script>
-<title>raSTATION</title>
-<style>
-body {
-    background-color: #daf4ef;
-    font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-h1 {
-    font-size: 2.5rem;
-    color: teal;
-    margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}	
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="addto.js"></script>
+    <title>raSTATION</title>
+    <style>
+    /* 1. IMPORT THE GOOGLE FONT AT THE VERY TOP OF THE STYLE TAG */
+    @import url('https://googleapis.com');
+
+    body {
+        background-color: #daf4ef;
+        /* 2. UPDATE THE PRIMARY FONT SYSTEM FOR THE BODY */
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        margin: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        -webkit-font-smoothing: antialiased;
+        color: #2D3748; /* Slightly softer than pure black to look more professional */
+    }
+    
+    h1 {
+        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
+        font-size: 2.5rem;
+        color: teal;
+        margin-bottom: 10px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+    }
+    
+    hr {
+        border: 0;
+        border-top: 2px solid #A4D9D0;
+        margin: 20px 0;
+    }	
+
+    /* --- NAVBAR STYLING --- */
+    .responsive-navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto 20px auto;
+        padding: 10px 20px;
+        background-color: white;
+        border-radius: 30px;
+        box-sizing: border-box;
+    }
+
+    .logo-link {
+        display: flex;
+        align-items:center;
+        max-width: 60%; 
+    }
+
+    .logo-link img {
+        height: auto;
+        max-height: 50px; 
+        width: 100%;      
+        max-width: 300px; 
+        object-fit: contain;
+    }
+     .logo-link img:hover {
+        transform: scale(1.08);
+    }
+
+   .nav-icons {
+        display: flex;
+        gap: 18px; 
+        align-items: center;
+    }
+
+    .nav-icons img {
+        height: 38px; 
+        width: auto;
+        transition: transform 0.2s ease;
+    }
+
+    .nav-icons img:hover {
+        transform: scale(1.08);
+    }
+
+    /* --- CATEGORIES SECTION --- */
+    .intro-text {
+        text-align: left;
+        margin: 10px auto 25px auto;
+        max-width: 1200px;
+        color: #4a5568;
+    }
+
+    .grid-container {
+        display: grid;
+        /* MOBILE: Forces exactly 3 columns (5 full rows for 15 items) */
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px 12px; 
+        max-width: 1200px;
+        margin: 0 auto 40px auto;
+        text-align: center;
+    }
+
+    .category-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration: none;
+        color: #4a5568; /* Elegant slate gray font link */
+        font-weight:600 ;
+        font-size: 0.75rem; 
+        letter-spacing: 0.5px;
+        transition: color 0.2s ease;
+    }
+    .category-item:hover {
+        color: #008080; /* Text shifts to brand teal on image interaction */
+    }
+
     .cir-img {
-	height: 200px;
-	width: 200px;
-	border-radius: 50%;
-	border: solid 4px teal;
-	transition: transform 0.3s ease;
-}
-   .cir-img:hover {
-        transform: scale(1.1);
-}
-    .inline-div {
-        display: inline-block;
-        margin-right:20;
-}
+        /* Small phone target size */
+       height: 100px; 
+        width: 100px;
+        border-radius: 50%;
+        border: solid 3px #008080; 
+        box-shadow: 0 6px 12px rgba(0, 128, 128, 0.1); /* Floating circle illusion */
+        transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+        margin-bottom: 10px;
+        background-color: white;
+    }
+
+    .category-item:hover .cir-img {
+        transform: scale(1.08) translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 128, 128, 0.18);
+    }
+    
+    /* --- TABLET ADJUSTMENTS --- */
+     @media (min-width: 480px) and (max-width: 899px) {
+        .grid-container {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px 20px;
+        }
+        .category-item {
+            font-size: 0.9rem;
+        }
+        .cir-img {
+            height: 200px; 
+            width: 200px;
+            border: solid 4px #008080;
+        }
+    }
+
+    /* --- DESKTOP ADJUSTMENTS --- */
+    @media (min-width: 900px) {
+        .grid-container {
+            grid-template-columns: repeat(5, 1fr);
+            gap: 35px 20px;
+        }
+
+        .category-item {
+            font-size: 0.95rem;
+        }
+        .cir-img {
+            height: 180px; 
+            width: 180px;
+            border: solid 4px #008080;
+        }
+    }
+
+    /* --- FOOTER CONTACT SECTION --- */
+    .footer-section {
+        background-color: #A4D9D0; 
+        border: 1px solid #e2e8f0;
+        border-radius: 24px;
+        padding: 30px;
+        max-width: 1200px;
+        margin: 0 auto 20px auto;
+        box-sizing: border-box;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    @media (min-width: 768px) {
+        .footer-content {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start; /* Aligns contents neat across header baselines */
+            gap: 50px;
+        }
+    }
+
+     /* Footer heading style adjustment */
+    .footer-content h2, 
+    .footer-content h3,
+    .footer-section b {
+        color: #008080;
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+        display: block;
+    }
+
+    .footer-text {
+        flex: 1.4; /* Gives summary description more canvas width to reduce vertical stretching */
+        margin: 0;
+        line-height: 1.6;
+        color: #4a5568;
+        font-size: 0.95rem;
+    }
+
+      .footer-info {
+        flex: 0.8;
+        min-width: 260px;
+        line-height: 1.8;
+        color: #4a5568;
+        font-size: 0.95rem;
+        background: #A4D9D0; 
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .footer-info a {
+        color: #008080;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .footer-info a:hover {
+        text-decoration: underline;
+    }
+
+    .thank-you-msg {
+        text-align: center;
+        font-weight: 600;
+        color: #718096;
+        margin-top: 30px;
+        display: block;
+        font-size: 0.95rem;
+        border-top: 1px solid #edf2f7;
+        padding-top: 20px;
+    }
 </style>
-<h1>raSTATION</h1><hr>
-<pre style="background-color:white; border-radius: 30px;">
 
-<a href="index.html"><img src="images\homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
 </head>
-<hr>
-<body  bgcolor="daf4ef">
-<pre><p style="font-family:  'Libre Baskerville, Georgia, Quicksand', cursive;">Yes, we have a wide range of stationery products. What specifically are you looking for?</p>
-<div class="inline-div">
-	  <a href="pens.html"><img src="images/pen_collection.png" class="cir-img"></a>
-<center>         PENS</center></div><div class="inline-div">
-<a href="notebooks.html"><img src="images/notebooks.png" class="cir-img"></a>
-<center>NOTEBOOKS</center></div><div class="inline-div">
-<a href="crafts.html"><img src="images/Crafts.jpg" class="cir-img"></a>
-<center>CRAFTS</center></div><div class="inline-div">
-<a href="schoolsupplies.html"><img src="images/School-Stationery.jpg" class="cir-img"></a>
-<center>SCHOOL SUPPLIES</center></div><div class="inline-div">
-<a href="officesupplies.html"><img src="images/office-supp.jpg" class="cir-img"></a>
-<center>OFFICE SUPPLIES</center></div><br>
-<div class="inline-div">
-	  <a href="crayons.html"><img src="images/crayons.jpg" class="cir-img"></a>
-<center>         CRAYONS</center></div><div class="inline-div">
-<a href="paints.html"><img src="images/paints.jpg" class="cir-img"></a>
-<center>PAINTS</center></div><div class="inline-div">
-<a href="sketchpens.html"><img src="images/sketchpens.jpg" class="cir-img"></a>
-<center>SKETCH PENS</center></div><div class="inline-div">
-<a href="stickers.html"><img src="images/stickers.jpg" class="cir-img"></a>
-<center>STICKERS</center></div><div class="inline-div">
-<a href="highlighters.html"><img src="images/Pastel-Highlighters.jpg" class="cir-img"></a>
-<center>HIGHLIGHTERS</center></div><br>
-<div class="inline-div">
-	  <a href="pouches.html"><img src="images/stationery-pouches.jpg" class="cir-img"></a>
-<center>         POUCHES</center></div><div class="inline-div">
-<a href="stationaryholders.html"><img src="images/metal-pen-holder.jpg" class="cir-img"></a>
-<center>STATIONARY HOLDERS</center></div><div class="inline-div">
-<a href="stickynotes.html"><img src="images/stikynotes.jpg" class="cir-img"></a>
-<center>STICKY NOTES</center></div><div class="inline-div">
-<a href="bookmarks.html"><img src="images/bookmarks.jpg" class="cir-img"></a>
-<center>BOOKMARKS</center></div><div class="inline-div">
-<a href="paperweight.html"><img src="images/Paper_Weight.jpg" class="cir-img"></a>
-<center>PAPER WEIGHT</center></div></pre><br>
-<div style="background-color:#A4D9D0; border-radius: 5%;"><hr>
-<h2 style="margin:10px">CONTACT US ON:</h2><pre>
-<div class="inline-div"><p style="font-family:  'Libre Baskerville, Georgia, Quicksand', cursive; margin:10px">
-At raSTATION , we offer a curated collection of premium stationery to inspire creativity and organization.			<b>Email: </b><a href="mailto:ragi.fun@gmail.com">ragi.fun@gmail.com</a>
-From elegant notebooks and planners to high-quality pens and accessories, we have everything you need				<b>Contact:</b><a href="tel:+91 8234536875"> 8234536875</a>
-to enhance your everyday writing experience. Whether for work, school, or personal projects, our products 
-are designed to bring style and functionality to your space. Discover the perfect stationery to elevate your 
-productivity and creativity today !</p></div>
-<center><b>Thankyou! For visiting our Website</b></center>
-</pre>
+<body>
+
+    <h1>raSTATION</h1>
+    <hr>
+
+    <!-- Navbar -->
+    <nav class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </nav>
+
+    <hr>
+
+    <p class="intro-text">Yes, we have a wide range of stationery products. What specifically are you looking for?</p>
+
+    <!-- Categories Dynamic Grid -->
+    <div class="grid-container">
+        <a href="pens.html" class="category-item">
+            <img src="images/pen_collection.png" class="cir-img">
+            <span>PENS</span>
+        </a>
+        <a href="notebooks.html" class="category-item">
+            <img src="images/notebooks.png" class="cir-img">
+            <span>NOTEBOOKS</span>
+        </a>
+        <a href="crafts.html" class="category-item">
+            <img src="images/Crafts.jpg" class="cir-img">
+            <span>CRAFTS</span>
+        </a>
+        <a href="schoolsupplies.html" class="category-item">
+            <img src="images/School-Stationery.jpg" class="cir-img">
+            <span>SCHOOL SUPPLIES</span>
+        </a>
+        <a href="officesupplies.html" class="category-item">
+            <img src="images/office-supp.jpg" class="cir-img">
+            <span>OFFICE SUPPLIES</span>
+        </a>
+        <a href="crayons.html" class="category-item">
+            <img src="images/crayons.jpg" class="cir-img">
+            <span>CRAYONS</span>
+        </a>
+        <a href="paints.html" class="category-item">
+            <img src="images/paints.jpg" class="cir-img">
+            <span>PAINTS</span>
+        </a>
+        <a href="sketchpens.html" class="category-item">
+            <img src="images/sketchpens.jpg" class="cir-img">
+            <span>SKETCH PENS</span>
+        </a>
+        <a href="stickers.html" class="category-item">
+            <img src="images/stickers.jpg" class="cir-img">
+            <span>STICKERS</span>
+        </a>
+        <a href="highlighters.html" class="category-item">
+            <img src="images/Pastel-Highlighters.jpg" class="cir-img">
+            <span>HIGHLIGHTERS</span>
+        </a>
+        <a href="pouches.html" class="category-item">
+            <img src="images/stationery-pouches.jpg" class="cir-img">
+            <span>POUCHES</span>
+        </a>
+        <a href="stationaryholders.html" class="category-item">
+            <img src="images/metal-pen-holder.jpg" class="cir-img">
+            <span>STATIONARY HOLDERS</span>
+        </a>
+        <a href="stickynotes.html" class="category-item">
+            <img src="images/stikynotes.jpg" class="cir-img">
+            <span>STICKY NOTES</span>
+        </a>
+        <a href="bookmarks.html" class="category-item">
+            <img src="images/bookmarks.jpg" class="cir-img">
+            <span>BOOKMARKS</span>
+        </a>
+        <a href="paperweight.html" class="category-item">
+            <img src="images/Paper_Weight.jpg" class="cir-img">
+            <span>PAPER WEIGHT</span>
+        </a>
+    </div>
+
+    <!-- Contact & Footer Section -->
+    <div class="footer-section">
+        <h2>CONTACT US ON:</h2>
+        <div class="footer-content">
+            <p class="footer-text">
+                At raSTATION, we offer a curated collection of premium stationery to inspire creativity and organization. 
+                From elegant notebooks and planners to high-quality pens and accessories, we have everything you need 
+                to enhance your everyday writing experience. Whether for work, school, or personal projects, our products 
+                are designed to bring style and functionality to your space. Discover the perfect stationery to elevate your 
+                productivity and creativity today!
+            </p>
+            <div class="footer-info">
+                <b>Email:</b> <a href="mailto:ragini.vishw04@gmail.com">ragini.vishw04@gmail.com</a><br>
+                <b>Contact:</b> <a href="tel:+918234536875">8234536875</a>
+            </div>
+        </div>
+        <span class="thank-you-msg">Thank you! For visiting our Website</span>
+    </div>
+
 </body>
 </html>

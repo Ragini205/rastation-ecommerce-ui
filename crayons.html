@@ -1,138 +1,209 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying crayons&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius: 30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen; color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying crayons&#128516</title>
+    <!-- Linking your clean external stylesheet file -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/61WQuwLJmBL._SL1500_.jpg" height="210" width="230"></center>
-<p><h3> Tear Drop Grip Crayons       </h3><br>
- Price <b>Rs 189/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>Premium 6 Pcs</li>
-<li>Non-Breakable</li>
-<li>Non-Greasy Crayon</li>
-<li>Multicolour</li></p>
-<center><button onclick="addToCart('Tear Drop Grip Crayons', 189)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxSdZU8DRpx319exYXcLv_gisyrYB4ODznT67agi6gHK1r-BRBmf6mTpMt6NeLGJ-xzDKpeVP5i-aX6zqVcDS4Qox0_s4WDjcX6xCVpn4&usqp=CAE" width=250" height="210" width="220"></center>
-<p><h3> Parteet Colors Box  </h3><br>
- Price<b> Rs 372/-</b>
- <b> Highlights:-</b>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout Matching All Other Sub-pages -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<li> with Color Pencil Crayons	        </li>
-<li>Set of 46 Pieces</li>
-<li> with Water Color</li>
-<li> with Sketch Pens </li></p>
-<center><button onclick="addToCart('Parteet Colors Box', 372)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/818PPEzUYQL._AC_SL1500_.jpg" height="210" width="250"></center>
-<p><h3> Honeysticks Super Jumbo Crayons </h3><br>
- Price<b> Rs 320/- </b>
- <b> Highlights:-</b>
+    <!-- Grid Container Framework Structure -->
+    <div class="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/61WQuwLJmBL._SL1500_.jpg" alt="Tear Drop Grip Crayons">
+            </div>
+            <div class="product-info">
+                <h3>Tear Drop Grip Crayons</h3>
+                <p class="price">Price: <b>Rs 189/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Premium 6 Pcs</li>
+                    <li>Non-Breakable</li>
+                    <li>Non-Greasy Crayon</li>
+                    <li>Multicolour</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Tear Drop Grip Crayons', 189)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Including 12 pcs</li>
-<li>  Non Toxic.</li>
-<li>100% Pure Beeswax </li>
-<li>Crayons with Food Grade Colours</li></p>
-<center><button onclick="addToCart('Honeysticks Super Jumbo Crayons', 320)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/8189xLkCWXL._SL1500_.jpg" height="210" width="250"></center>
-<p><h3> Apsara Oil Pastels 50 shades	     </h3><br>
- Price <b>Rs 230/-</b>
- <b> Highlights:-</b>
+        <!-- Product 2 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxSdZU8DRpx319exYXcLv_gisyrYB4ODznT67agi6gHK1r-BRBmf6mTpMt6NeLGJ-xzDKpeVP5i-aX6zqVcDS4Qox0_s4WDjcX6xCVpn4&usqp=CAE" alt="Parteet Colors Box">
+            </div>
+            <div class="product-info">
+                <h3>Parteet Colors Box</h3>
+                <p class="price">Price: <b>Rs 372/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>with Color Pencil Crayons</li>
+                    <li>Set of 46 Pieces</li>
+                    <li>with Water Color</li>
+                    <li>with Sketch Pens</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Parteet Colors Box', 372)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Smooth Color Intermixing</li>
-<li> Brilliant Colours</li>
-<li>Round Shape</li>
-<li>Non-Toxic & Safe</li></p>
-<center><button onclick="addToCart('Apsara Oil Pastels 50 shades', 230)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
+        <!-- Product 3 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/818PPEzUYQL._AC_SL1500_.jpg" alt="Honeysticks Super Jumbo Crayons">
+            </div>
+            <div class="product-info">
+                <h3>Honeysticks Super Jumbo Crayons</h3>
+                <p class="price">Price: <b>Rs 320/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Including 12 pcs</li>
+                    <li>Non Toxic</li>
+                    <li>100% Pure Beeswax</li>
+                    <li>Crayons with Food Grade Colours</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Honeysticks Super Jumbo Crayons', 320)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/719kvDCKvgL._SL1500_.jpg" height="240" width="240"></center>
-<p><h3> Water-Drop Crayons 24 Count   </h3><br>
- Price <b>Rs 279/-</b>
- <b> Highlights:-</b>
+        <!-- Product 4 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/8189xLkCWXL._SL1500_.jpg" alt="Apsara Oil Pastels 50 shades">
+            </div>
+            <div class="product-info">
+                <h3>Apsara Oil Pastels 50 shades</h3>
+                <p class="price">Price: <b>Rs 230/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Smooth Color Intermixing</li>
+                    <li>Brilliant Colours</li>
+                    <li>Round Shape</li>
+                    <li>Non-Toxic & Safe</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Apsara Oil Pastels 50 shades', 230)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Non Toxic</li>
-<li> Washable Crayons</li>
-<li>Unbreakable</li>
-<li>Easy-Grip</li></p>
-<center><button onclick="addToCart('Water-Drop Crayons 24 Count', 279)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/716ep0LlMbL._SL1388_.jpg" height="240" width="240"></center>
-<p><h3> Non-Toxic Oil Pastel Crayon Sticks </h3><br>
- Price <b>Rs 410/-</b>
- <b> Highlights:-</b>
+        <!-- Product 5 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/719kvDCKvgL._SL1500_.jpg" alt="Water-Drop Crayons 24 Count">
+            </div>
+            <div class="product-info">
+                <h3>Water-Drop Crayons 24 Count</h3>
+                <p class="price">Price: <b>Rs 279/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Non Toxic</li>
+                    <li>Washable Crayons</li>
+                    <li>Unbreakable</li>
+                    <li>Easy-Grip</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Water-Drop Crayons 24 Count', 279)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>with Plastic Carry Case</li>
-<li>Set of 36 </li>
-<li>Age Range: Adult</li>
-<li>Brand: titli</li></p>
-<center><button onclick="addToCart('Non-Toxic Oil Pastel Crayon Sticks', 410)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/61E6+FFNFiL._SL1280_.jpg" height="230" width="240"></center>
-<p><h3> TECHZAGE Colouring Combo (Blue) </h3><br>
- Price<b> Rs 298/- </b>
- <b> Highlights:-</b>
+        <!-- Product 6 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/716ep0LlMbL._SL1388_.jpg" alt="Non-Toxic Oil Pastel Crayon Sticks">
+            </div>
+            <div class="product-info">
+                <h3>Non-Toxic Oil Pastel Crayon Sticks</h3>
+                <p class="price">Price: <b>Rs 410/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>with Plastic Carry Case</li>
+                    <li>Set of 36</li>
+                    <li>Age Range: Adult</li>
+                    <li>Brand: titli</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Non-Toxic Oil Pastel Crayon Sticks', 410)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Set of 42 Piece</li>
-<li>with Oil Pastels, Crayons, Water 
- Color, Sketch Pens Box</li>
-<li>gifting option</li>
-<li>Age Range: Kid</li></p>
-<center><button onclick="addToCart('TECHZAGE Colouring Combo (Blue)', 298)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://s.alicdn.com/@sc04/kf/H9b09a70d4d1941fd96080cb6c9ccdfadm.jpg_720x720q50.jpg" height="250" width="240"></center>
-<p><h3> Quality twist up plastic crayons </h3><br>
- Price <b>Rs 185/-</b>
- <b> Highlights:-</b>
+        <!-- Product 7 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/61E6+FFNFiL._SL1280_.jpg" alt="TECHZAGE Colouring Combo">
+            </div>
+            <div class="product-info">
+                <h3>TECHZAGE Colouring Combo (Blue)</h3>
+                <p class="price">Price: <b>Rs 298/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Set of 42 Piece</li>
+                    <li>with Oil Pastels, Crayons, Water</li>
+                    <li>Great gifting option</li>
+                    <li>Age Range: Kid</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('TECHZAGE Colouring Combo (Blue)', 298)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>twistable crayons</li>
-<li>custom smooth drawing</li>
-<li>rotating wax crayons</li>
-<li>Number of Colors: 12</li></p>
-<center><button onclick="addToCart('Quality twist up plastic crayons', 185)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+        <!-- Product 8 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://s.alicdn.com/@sc04/kf/H9b09a70d4d1941fd96080cb6c9ccdfadm.jpg_720x720q50.jpg" alt="Quality twist up plastic crayons">
+            </div>
+            <div class="product-info">
+                <h3>Quality twist up plastic crayons</h3>
+                <p class="price">Price: <b>Rs 185/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>twistable crayons</li>
+                    <li>custom smooth drawing</li>
+                    <li>rotating wax crayons</li>
+                    <li>Number of Colors: 12</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Quality twist up plastic crayons', 185)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+
+    </div>
 </body>
 </html>

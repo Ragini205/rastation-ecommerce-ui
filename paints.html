@@ -1,134 +1,200 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying paints&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius:30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen;
-                            color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying paints&#128516</title>
+    <!-- Linking external style sheet file asset accurately -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://i.pinimg.com/474x/c2/4d/44/c24d44db1dc341a3806eb7154a0f8bf4.jpg" height="210" width="230"></center>
-<p><h3>  Watercolor Paint Set          </h3><br>
- Price <b>Rs 189/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>Cute Essentials</li>
-<li>Non-Breakable</li>
-<li>Multicolour</li></p>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout Matching All Other Sub-pages -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<center><button onclick="addToCart('Watercolor Paint Set', 189)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxSdZU8DRpx319exYXcLv_gisyrYB4ODznT67agi6gHK1r-BRBmf6mTpMt6NeLGJ-xzDKpeVP5i-aX6zqVcDS4Qox0_s4WDjcX6xCVpn4&usqp=CAE" width=250" height="210" width="220"></center>
-<p><h3> Parteet Colors Box    </h3><br>
- Price<b> Rs 372/-</b>
- <b> Highlights:-</b>
+    <!-- Grid Container Framework Structure -->
+    <div class="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://i.pinimg.com/474x/c2/4d/44/c24d44db1dc341a3806eb7154a0f8bf4.jpg" alt="Watercolor Paint Set">
+            </div>
+            <div class="product-info">
+                <h3>Watercolor Paint Set</h3>
+                <p class="price">Price: <b>Rs 189/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Cute Essentials</li>
+                    <li>Non-Breakable</li>
+                    <li>Multicolour</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Watercolor Paint Set', 189)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li> with Color Pencil Crayons, Water    
- Color,Sketch Pens  </li>
-<li>Set of 46 Pieces</li>
-<li>Material: Plastic</li></p>
-<center><button onclick="addToCart('Parteet Colors Box', 372)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSR0wdTzs8gTKrooWP5udrVjQdR5b5SMoX9W9fbfD3sPbjqP3v2IvsI772urMdVAzL9SdhxtYc6FwrtfyrDV0rWUn3338iZZ_wZh1-y1yTI2d_KPNG48YSfoA&usqp=CAE" height="220" width="250"></center>
-<p><h3> Fevicryl Festive Combo Kit	</h3><br>
- Price<b> Rs 536/- </b>
- <b> Highlights:-</b>
+        <!-- Product 2 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxSdZU8DRpx319exYXcLv_gisyrYB4ODznT67agi6gHK1r-BRBmf6mTpMt6NeLGJ-xzDKpeVP5i-aX6zqVcDS4Qox0_s4WDjcX6xCVpn4&usqp=CAE" alt="Parteet Colors Box">
+            </div>
+            <div class="product-info">
+                <h3>Parteet Colors Box</h3>
+                <p class="price">Price: <b>Rs 372/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>with Color Pencil Crayons, Water Color, Sketch Pens</li>
+                    <li>Set of 46 Pieces</li>
+                    <li>Material: Plastic</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Parteet Colors Box', 372)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Combo Kit Of Acrylic Colours,
- Glass Colours 3d Outliners And
- Fine Art Canvas With Brushes</li>
-<li>Once Dry Become Water-resistant</li></p>
-<center><button onclick="addToCart('Fevicryl Festive Combo Kit', 536)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/51ChbUmsuWL._AC_SX679_.jpg" height="210" width="250"></center>
-<p><h3> Paint Brush Watercolor Set	     </h3><br>
- Price <b>Rs 260/-</b>
- <b> Highlights:-</b>
+        <!-- Product 3 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSR0wdTzs8gTKrooWP5udrVjQdR5b5SMoX9W9fbfD3sPbjqP3v2IvsI772urMdVAzL9SdhxtYc6FwrtfyrDV0rWUn3338iZZ_wZh1-y1yTI2d_KPNG48YSfoA&usqp=CAE" alt="Fevicryl Festive Combo Kit">
+            </div>
+            <div class="product-info">
+                <h3>Fevicryl Festive Combo Kit</h3>
+                <p class="price">Price: <b>Rs 536/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Combo of Acrylic, Glass Colours, Outliners & Canvas</li>
+                    <li>Once dry becomes water-resistant</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Fevicryl Festive Combo Kit', 536)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Gouache Detail Brush</li>
-<li>Acrylic Painting Tool</li>
-<li>Oil Painting Brush Cute</li></p>
-<center><button onclick="addToCart('Paint Brush Watercolor Set', 260)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
+        <!-- Product 4 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/51ChbUmsuWL._AC_SX679_.jpg" alt="Paint Brush Set">
+            </div>
+            <div class="product-info">
+                <h3>Paint Brush Watercolor Set</h3>
+                <p class="price">Price: <b>Rs 260/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Gouache Detail Brush</li>
+                    <li>Acrylic Painting Tool</li>
+                    <li>Oil Painting Brush Cute</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Paint Brush Watercolor Set', 260)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<div class="inline-div">
-<center><img src="https://static.wixstatic.com/media/9200d4_c302f41874874bb0b70d6072ad072610~mv2.jpg/v1/fill/w_750,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/9200d4_c302f41874874bb0b70d6072ad072610~mv2.jpg" height="240" width="240"></center>
-<p><h3> Paint brush sketch pen  	</h3><br>
- Price <b>Rs 270/-</b>
- <b> Highlights:-</b>
+        <!-- Product 5 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://static.wixstatic.com/media/9200d4_c302f41874874bb0b70d6072ad072610~mv2.jpg/v1/fill/w_750,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/9200d4_c302f41874874bb0b70d6072ad072610~mv2.jpg" alt="Paint Brush Sketch Pen">
+            </div>
+            <div class="product-info">
+                <h3>Paint brush sketch pen</h3>
+                <p class="price">Price: <b>Rs 270/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Non Toxic</li>
+                    <li>Set of 12 shades</li>
+                    <li>Return gift for kids</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Paint brush sketch pen', 270)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Non Toxic</li>
-<li>Set of 12 shades</li>
-<li>return gift for kids</li></p>
-<center><button onclick="addToCart('Paint brush sketch pen', 270)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRGlnjzXKhJzDzy9YhS-c8fUvlEWFwY22N2k_5JM3Kbo_O6iSkA51cS9CZRMHKnANmBYcq37fpFnIB895odA0oAqRL_3ShVUyEqjOBBJKr2GL-QYsIlvlKHIw&usqp=CAE" height="240" width="240"></center>
-<p><h3> Mont Marte Vivid Colours Paint Set </h3><br>
- Price <b>Rs 1100/-</b>
- <b> Highlights:-</b>
+        <!-- Product 6 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRGlnjzXKhJzDzy9YhS-c8fUvlEWFwY22N2k_5JM3Kbo_O6iSkA51cS9CZRMHKnANmBYcq37fpFnIB895odA0oAqRL_3ShVUyEqjOBBJKr2GL-QYsIlvlKHIw&usqp=CAE" alt="Mont Marte Paint Set">
+            </div>
+            <div class="product-info">
+                <h3>Mont Marte Vivid Colours Paint Set</h3>
+                <p class="price">Price: <b>Rs 1100/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>With Plastic Carry Case</li>
+                    <li>Set of 80Pc</li>
+                    <li>Includes a palette and brush</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Mont Marte Vivid Colours Paint Set', 1100)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>with Plastic Carry Case</li>
-<li>Set of  80Pc</li>
-<li> includes a palette and brush</li></p>
-<center><button onclick="addToCart('Mont Marte Vivid Colours Paint Set', 1100)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/61E6+FFNFiL._SL1280_.jpg" height="230" width="240"></center>
-<p><h3> TECHZAGE Colouring Combo (Blue)  </h3><br>
- Price<b> Rs 298/- </b>
- <b> Highlights:-</b>
+        <!-- Product 7 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/61E6+FFNFiL._SL1280_.jpg" alt="TECHZAGE Colouring Combo">
+            </div>
+            <div class="product-info">
+                <h3>TECHZAGE Colouring Combo (Blue)</h3>
+                <p class="price">Price: <b>Rs 298/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Set of 42 Piece</li>
+                    <li>With Oil Pastels, Crayons & Sketch Pens</li>
+                    <li>Age Range: Kid</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('TECHZAGE Colouring Combo (Blue)(42)', 298)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Set of 42 Piece</li>
-<li>with Oil Pastels, Crayons, Water 
- Color, Sketch Pens Box</li>
-<li>Age Range: Kid</li></p>
-<center><button onclick="addToCart('TECHZAGE Colouring Combo (Blue)(42)', 298)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRxbDfEAqTcLjL4hI2R3U49M33Cr3LXCFSCOFQ-W6992bDGqIWdSFXY1M6wYEaY91AmzjuobZf8MxyAvvE9JoYRSUEA2Kg_KFdr8fTEOoF6qJK-rDlSwLJGNQ&usqp=CAE" height="250" width="240"></center>
-<p><h3> Doms 5 Shades Fluid Acrylic     </h3><br>
- Price <b>Rs 185/-</b>
- <b> Highlights:-</b>
+        <!-- Product 8 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRxbDfEAqTcLjL4hI2R3U49M33Cr3LXCFSCOFQ-W6992bDGqIWdSFXY1M6wYEaY91AmzjuobZf8MxyAvvE9JoYRSUEA2Kg_KFdr8fTEOoF6qJK-rDlSwLJGNQ&usqp=CAE" alt="Doms Fluid Acrylic">
+            </div>
+            <div class="product-info">
+                <h3>Doms 5 Shades Fluid Acrylic</h3>
+                <p class="price">Price: <b>Rs 185/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Hobby Essentials</li>
+                    <li>Custom smooth drawing</li>
+                    <li>Brand: Grover Techno</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Doms 5 Shades Fluid Acrylic', 185)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Hobby Essentials</li>
-<li>custom smooth drawing</li>
-<li>brand- Grover Techno</li></p>
-<center><button onclick="addToCart('Doms 5 Shades Fluid Acrylic', 185)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+    </div>
 </body>
 </html>

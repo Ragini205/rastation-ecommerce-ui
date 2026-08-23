@@ -1,132 +1,199 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying stickers&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius:30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen;
-                            color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying school supplies&#128516</title>
+    <!-- External stylesheet linkage -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://images.meesho.com/images/products/193863714/fkwj8_512.webp" height="210" width="230"></center>
-<p><h3> Star Shaped Sticker    </h3><br>
- Price <b>Rs 155/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>for School Crafts & Projects       </li>
-<li>900 Pieces</li>
-<li>Multicolour</li></p>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<center><button onclick="addToCart('Star Shaped Sticker', 155)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://m.media-amazon.com/images/I/51PY7L7cc3L.jpg" width=250" height="210" width="220"></center>
-<p><h3> 3D Puffy 200+ Panda Stickers	   </h3><br>
- Price<b> Rs 199/-</b>
- <b> Highlights:-</b>
+    <!-- Fixed Grid & Card Block Container -->
+    <div class="product-grid">
+        <!--produt 1-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://images.meesho.com/images/products/193863714/fkwj8_512.webp">
+            </div>
+            <div class="product-info">
+                <h3> Star Shaped Sticker </h3>
+                <p class="price">Price: <b>Rs 155/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>for School Crafts & Projects </li>
+                    <li>900 Pieces</li>
+                    <li>Multicolour</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Star Shaped Sticker', 155)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 2-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://m.media-amazon.com/images/I/51PY7L7cc3L.jpg">
+            </div>
+            <div class="product-info">
+                <h3> 3D Puffy 200+ Panda Stickers </h3>
+                <p class="price">Price: <b> Rs 199/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>3D Stickers</li>
+                    <li>Book Decoration</li>
+                    <li>4 Strap</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('3D Puffy 200+ Panda Stickers(4)', 199)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 3-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://static.vecteezy.com/system/resources/previews/012/625/861/non_2x/name-and-class-back-to-school-labels-set-stickers-for-notebook-bright-stickers-rectangular-label-cute-characters-color-isolated-illustration-vector.jpg">
+            </div>
+            <div class="product-info">
+                <h3> School Name Labels </h3>
+                <p class="price">Price: <b> Rs 45/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>vector graphics</li>
+                    <li>clipart images</li>
+                    <li>Pack of 3</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('School Name Labels', 45)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 4-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ8SCGx2LP0pWB7ul2K8n4n3zOCOvsxb0lLt7CttTxJfWE9_29kfe3uvOlbJGU60pvYOwAyNv6ocqB1_yzwhP_vvVej3rRbKg&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3> Smiley Stickers Emoji </h3>
+                <p class="price">Price: <b>Rs 199/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>Pack of 10 Sheet</li>
+                    <li>Hookcart Cartoon Puffy</li>
+                    <li>Self Adhesive Plastic</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Smiley Stickers Emoji(10)', 199)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>3D Stickers</li>
-<li>Book Decoration</li>
-<li>4 Strap</li></p>
+        <!--produt 5-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTuiQbpxGUgc0lH3ZHlxqYk6VHGbpXZToUSgwz2kSMbDq6bgDNtRyQMPImmpQkbAOQl0YLpt6QHc0CDcC2aPdpk3fLtmWn_IomX9DEoUg&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3> FunBlast 3D Puffy Sticker Set</h3>
+                <p class="price">Price: <b>Rs 446/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>1 set (4 sheets)</li>
+                    <li> (Multicolour)</li>
+                    <li>return gift for kids</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('FunBlast 3D Puffy Sticker Set', 446)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produt 6-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRo4nCtMMSmdYlHgFRDQIR6-uqIK7WXMLAql0dAeroIoar__U32Kt6ES6a_ucd1_mEEV8bwAMw8E2tqdtvKd2pEv9JkoR6aI3tFvw7dWCmG&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3> Colourful Cartoon Sticker Sheet </h3>
+                <p class="price">Price: <b>Rs 40/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>1 set (4 sheets)</li>
+                    <li> (Multicolour)</li>
+                    <li>return gift for kids</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Colourful Cartoon Sticker Sheet', 40)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<center><button onclick="addToCart('3D Puffy 200+ Panda Stickers(4)', 199)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://static.vecteezy.com/system/resources/previews/012/625/861/non_2x/name-and-class-back-to-school-labels-set-stickers-for-notebook-bright-stickers-rectangular-label-cute-characters-color-isolated-illustration-vector.jpg" height="220" width="250"></center>
-<p><h3> School Name Labels		 </h3><br>
- Price<b> Rs 45/- </b>
- <b> Highlights:-</b>
-
-<li>vector graphics</li>
-<li>clipart images</li>
-<li>Pack of 3</li></p>
-<center><button onclick="addToCart('School Name Labels', 45)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ8SCGx2LP0pWB7ul2K8n4n3zOCOvsxb0lLt7CttTxJfWE9_29kfe3uvOlbJGU60pvYOwAyNv6ocqB1_yzwhP_vvVej3rRbKg&usqp=CAE" height="220" width="250"></center>
-<p><h3> Smiley Stickers Emoji            </h3><br>
- Price <b>Rs 199/-</b>
- <b> Highlights:-</b>
-
-<li>Pack of 10 Sheet</li>
-<li>Hookcart Cartoon Puffy</li>
-<li>Self Adhesive Plastic</li></p>
-<center><button onclick="addToCart('Smiley Stickers Emoji(10)', 199)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-
-<div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTuiQbpxGUgc0lH3ZHlxqYk6VHGbpXZToUSgwz2kSMbDq6bgDNtRyQMPImmpQkbAOQl0YLpt6QHc0CDcC2aPdpk3fLtmWn_IomX9DEoUg&usqp=CAE" height="240" width="240"></center>
-<p><h3> FunBlast 3D Puffy Sticker Set</h3><br>
- Price <b>Rs 446/-</b>
- <b> Highlights:-</b>
-
-<li>1 set (4 sheets)</li>
-<li> (Multicolour)</li>
-<li>return gift for kids</li></p>
-<center><button onclick="addToCart('FunBlast 3D Puffy Sticker Set', 446)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRo4nCtMMSmdYlHgFRDQIR6-uqIK7WXMLAql0dAeroIoar__U32Kt6ES6a_ucd1_mEEV8bwAMw8E2tqdtvKd2pEv9JkoR6aI3tFvw7dWCmG&usqp=CAE" height="240" width="240"></center>
-<p><h3> Colourful Cartoon Sticker Sheet  </h3><br>
- Price <b>Rs 40/-</b>
- <b> Highlights:-</b>
-
-<li>1 set (4 sheets)</li>
-<li> (Multicolour)</li>
-<li>return gift for kids</li></p>
-<center><button onclick="addToCart('Colourful Cartoon Sticker Sheet', 40)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTswPvOmpvkPho2Kcwzhvr_gSdzyr6ftzP7mmq3J_97gGFiqCHWC_ZeURheBE_oqDsyaQfwhn7A1xiPP9uraxtpQs_dkN3uQD6KqKqM6QA&usqp=CAE" height="230" width="240"></center>
-<p><h3> Cute cartoons Name slip stickers </h3><br>
- Price<b> Rs 140/- </b>
- <b> Highlights:-</b>
-
-<li>35 pieces</li>
-<li>Multicolor</li>
-<li>Age Range: Kid</li></p>
-<center><button onclick="addToCart('Cute cartoons Name slip stickers', 140)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQW1tYLFQfWZHOs3jIqjqyXKG7o6LR0lIWrL2QBlabKDGr0ejOCO81jm001jiGWi8PCrk_nGFcdt_uoSnwTYiuHO-OK6Aeueb2jFOaUkS4t3WROcGRmi64a&usqp=CAE" height="230" width="240"></center>
-<p><h3> Minion Cartoon Sticker (Pack of 1) </h3><br>
- Price <b>Rs 15/-</b>
- <b> Highlights:-</b>
-
-<li>Hobby Essentials</li>
-<li>3D Small Minion</li>
-<li>Reviewers noted: attractive</li></p>
-<center><button onclick="addToCart('Minion Cartoon Sticker(Pack of 1)', 15)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+        <!--produt 7-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTswPvOmpvkPho2Kcwzhvr_gSdzyr6ftzP7mmq3J_97gGFiqCHWC_ZeURheBE_oqDsyaQfwhn7A1xiPP9uraxtpQs_dkN3uQD6KqKqM6QA&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3> Cute cartoons Name slip stickers </h3>
+                <p class="price">Price: <b> Rs 140/- </b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>35 pieces</li>
+                    <li>Multicolor</li>
+                    <li>Age Range: Kid</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Cute cartoons Name slip stickers', 140)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+        
+        <!--produvt 8-->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQW1tYLFQfWZHOs3jIqjqyXKG7o6LR0lIWrL2QBlabKDGr0ejOCO81jm001jiGWi8PCrk_nGFcdt_uoSnwTYiuHO-OK6Aeueb2jFOaUkS4t3WROcGRmi64a&usqp=CAE">
+            </div>
+            <div class="product-info">
+                <h3> Minion Cartoon Sticker (Pack of 1) </h3>
+                <p class="price">Price: <b>Rs 15/-</b></p><br>
+                <b> Highlights:-</b>
+                <ul>
+                    <li>Hobby Essentials</li>
+                    <li>3D Small Minion</li>
+                    <li>Reviewers noted: attractive</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Minion Cartoon Sticker(Pack of 1)', 15)">Add to Cart</button>
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

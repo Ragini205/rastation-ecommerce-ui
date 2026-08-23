@@ -1,132 +1,200 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="addto.js"></script>
-<title>buying Paper weight&#128516</title>
-<tr><th><h1>raSTATION</h1></th></tr><hr>
-<pre style="background-color:white; border-radius:30px;">
-
-<a href="index.html"><img src="images/homebutton.png" height="50" width="300"></a>		        										       <a href="cart.html" class="icon"><img src="images/cart.png" height="50"></a>     <a href="login.html" class="icon"><img src="images/log.png" height="50"></a>
-
-</pre>
-<style>
-    body {
-        background-color: #FFFAF0;
-        font-family: 'Libre Baskerville', Georgia, Quicksand, cursive;
-}
-    h1 {
-       font-size: 2.5rem;
-       color: teal;
-      margin-bottom: 10px;
-}
-hr {
-    border: 1px solid #A4D9D0;
-}
-    .inline-div {
-	display: inline-block;
-	margin-right:20;
-	padding:5;
-	background-color:daf4ef;
-	border-radius: 10px;
-	box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
-    }
-    div img { border-radius: 10px;}
-    div img:hover{ transform: scale(1.1);}
-    button:hover{background-color:lightseagreen;
-                            color:white; }
-button {
-border-radius: 15px;
-height:50; width:120; background-color:Turquoise;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buying Paper weight&#128516</title>
+    <!-- Linking external style sheet file asset accurately -->
+    <link rel="stylesheet" href="addtoss.css">
+    <script src="addto.js"></script>
 </head>
-<hr>
-<body bgcolor="#FFFFFF">
-<pre>
-<div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS8EDXeineU-XTDDEUDEDNWRBuurxkF0HtiGlKXiIkTMbOxMO6XJH4B_T5E5ZhU-nbmlOWNYtNu0wC_5I3zsmf9M1XUFN03SGx3uTMomNP8O29TaHt6dtEfsg&usqp=CAE" height="210" width="230"></center>
-<p><h3> Paper Weight - Lattu          </h3><br>
-<b>Rs 40/- </b>
-<b> Highlights:-</b>
+<body>
 
-<li>Decorative glass</li>
-<li>Perfect design</li>
-<li>Beautifully crafted</li></p>
+    <h1>raSTATION</h1>
+    <hr>
+    
+    <!-- Responsive Navbar Layout Matching All Other Sub-pages -->
+    <div class="responsive-navbar">
+        <a href="index.html" class="logo-link">
+            <img src="images/homebutton.png" alt="Home">
+        </a>                                                                               
+        <div class="nav-icons">
+            <a href="cart.html" class="icon"><img src="images/cart.png" alt="Cart"></a>     
+            <a href="login.html" class="icon"><img src="images/log.png" alt="Login"></a>
+        </div>
+    </div>
+    <hr>
 
-<center><button onclick="addToCart('Paper Weight - Lattu', 40)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZCS9D8i38FnIGrIO22-LGLRMd196uWGltM-bZRFfrmiObUaDjUXDaZbTgZptyHA5OqduOuKi25Td0hkgVgrsDzBnMNvEqWdOqxmtmIsbu0sJgBKLGgHUOSg&usqp=CAE" width=250" height="210" width="180"></center>
-<p><h3> Real Dried Flower Paper Weight     </h3><br>
- Price<b> Rs 691/-</b>
- <b> Highlights:-</b>
+    <!-- Grid Container Framework Structure -->
+    <div class="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS8EDXeineU-XTDDEUDEDNWRBuurxkF0HtiGlKXiIkTMbOxMO6XJH4B_T5E5ZhU-nbmlOWNYtNu0wC_5I3zsmf9M1XUFN03SGx3uTMomNP8O29TaHt6dtEfsg&usqp=CAE" alt="Paper Weight - Lattu">
+            </div>
+            <div class="product-info">
+                <h3>Paper Weight - Lattu</h3>
+                <p class="price">Price: <b>Rs 40/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Decorative glass</li>
+                    <li>Perfect design</li>
+                    <li>Beautifully crafted</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Paper Weight - Lattu', 40)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Mini Flower Preservation</li>
-<li>Desk Accessory</li>
-<li>Beautifully crafted</li></p>
+        <!-- Product 2 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZCS9D8i38FnIGrIO22-LGLRMd196uWGltM-bZRFfrmiObUaDjUXDaZbTgZptyHA5OqduOuKi25Td0hkgVgrsDzBnMNvEqWdOqxmtmIsbu0sJgBKLGgHUOSg&usqp=CAE" alt="Real Dried Flower Paper Weight">
+            </div>
+            <div class="product-info">
+                <h3>Real Dried Flower Paper Weight</h3>
+                <p class="price">Price: <b>Rs 691/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Mini Flower Preservation</li>
+                    <li>Desk Accessory</li>
+                    <li>Beautifully crafted</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Real Dried Flower Paper Weight', 691)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<center><button onclick="addToCart('Real Dried Flower Paper Weight', 691)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTiM-KAB2PA4L6XhzgReEmDPRBQSJMKX5MVtRCxnIxGLCC2Z-kz0lXVQZxfvvKJF7PKdBdN_wX-coG3ivPL_sNrGxSu-l2s18He9MzUEk0Nv2hOpVTNzOtilA&usqp=CAE" height="225" width="230"></center>
-<p><h3> Yey Cutting Chai Shape Paper Weight</h3><br>
- Price<b> Rs 398/- </b>
- <b> Highlights:-</b>
+        <!-- Product 3 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTiM-KAB2PA4L6XhzgReEmDPRBQSJMKX5MVtRCxnIxGLCC2Z-kz0lXVQZxfvvKJF7PKdBdN_wX-coG3ivPL_sNrGxSu-l2s18He9MzUEk0Nv2hOpVTNzOtilA&usqp=CAE" alt="Yey Cutting Chai Shape Paper Weight">
+            </div>
+            <div class="product-info">
+                <h3>Yey Cutting Chai Shape Paper Weight</h3>
+                <p class="price">Price: <b>Rs 398/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Prank Toy</li>
+                    <li>Showpiece</li>
+                    <li>Lightweight and Durable</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Yey Cutting Chai Shape Paper Weight', 398)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Prank Toy</li>
-<li> Showpiece</li>
-<li>Lightweight and Durable</li></p>
-<center><button onclick="addToCart('Yey Cutting Chai Shape Paper Weight', 398)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQVrk30dWrIMAr5ZiCEroZOwJBqx28y8XNpZs5h-tgfq18YsXX2pPfXVzuO9WSYwjD9xdEu0_cJvHqBHg0WU1M_IeHnheMQMGgZNPGQAFRff0SoWIbvd4iTbw&usqp=CAE" height="220" width="210"></center>
-<p><h3> Burger Shape Paper Weight	</h3><br>
- Price <b>Rs 325/-</b>
- <b> Highlights:-</b>
+        <!-- Product 4 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQVrk30dWrIMAr5ZiCEroZOwJBqx28y8XNpZs5h-tgfq18YsXX2pPfXVzuO9WSYwjD9xdEu0_cJvHqBHg0WU1M_IeHnheMQMGgZNPGQAFRff0SoWIbvd4iTbw&usqp=CAE" alt="Burger Shape Paper Weight">
+            </div>
+            <div class="product-info">
+                <h3>Burger Shape Paper Weight</h3>
+                <p class="price">Price: <b>Rs 325/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Prank Toy</li>
+                    <li>Showpiece</li>
+                    <li>Lightweight and Durable</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Burger Shape Paper Weight', 325)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>Prank Toy</li>
-<li> Showpiece</li>
-<li>Lightweight and Durable</li></p>
-<center><button onclick="addToCart('Burger Shape Paper Weight', 325)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
+        <!-- Product 5 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRAX1n8a35aSE_vJTYp53ozfWcE6Mo4w4nnuGuZHP0ri6KkLaMS_GpF5jjOjtJNCVCp_Jy2zEABmCPNpNRLaj0Uvf4k0uQAJKag1win-7k&usqp=CAE" alt="LeafyAffair-Orb Paperweight">
+            </div>
+            <div class="product-info">
+                <h3>LeafyAffair-Orb Paperweight</h3>
+                <p class="price">Price: <b>Rs 2999/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>A 'Seer' or 'Scryer'</li>
+                    <li>Showcase a delightful fusion</li>
+                    <li>Crystal composition</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('LeafyAffair-Orb Paperweight', 2999)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRAX1n8a35aSE_vJTYp53ozfWcE6Mo4w4nnuGuZHP0ri6KkLaMS_GpF5jjOjtJNCVCp_Jy2zEABmCPNpNRLaj0Uvf4k0uQAJKag1win-7k&usqp=CAE" height="230" width="240"></center>
-<p><h3> LeafyAffair-Orb Paperweight      </h3><br>
- Price <b>Rs 2999/-</b>
- <b> Highlights:-</b>
+        <!-- Product 6 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTPQVW8qOw1FhrszrU8xZlua6cx594M-i9N4RZ1vp5INuMYd6kD8V6yEpnzsjSeU06pSyl2ez80qXl5XqAhTh7eabE9tzDLTtHEF3Ceql4&usqp=CAE" alt="Brass Rabbit Paper Weights">
+            </div>
+            <div class="product-info">
+                <h3>Brass Rabbit Paper Weights</h3>
+                <p class="price">Price: <b>Rs 1258/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Double as elegant decor</li>
+                    <li>Enhancing layout profiles</li>
+                    <li>Aesthetics driven structure</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Brass Rabbit Paper Weights', 1258)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>A 'Seer' or 'Scryer</li>
-<li>showcase a delightful fusion</li>
-<li>crystal</li></p>
-<center><button onclick="addToCart('LeafyAffair-Orb Paperweight', 2999)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTPQVW8qOw1FhrszrU8xZlua6cx594M-i9N4RZ1vp5INuMYd6kD8V6yEpnzsjSeU06pSyl2ez80qXl5XqAhTh7eabE9tzDLTtHEF3Ceql4&usqp=CAE" height="220" width="240"></center>
-<p><h3> Brass Rabbit Paper Weights        </h3><br>
- Price <b>Rs 1258/-</b>
- <b> Highlights:-</b>
+        <!-- Product 7 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRd4QBfnegN3uKgh589jEXL9Kz_GzJQsoz4yxztK15x9eHGHxJQpMM1gBnl1xrOYxCm_cY2O9m61YXQm34q800yQem04nsbNsXuaMuM5O1zr5Y3gcg4wdqP&usqp=CAE" alt="Decorative paper Weight">
+            </div>
+            <div class="product-info">
+                <h3>Decorative paper Weight</h3>
+                <p class="price">Price: <b>Rs 120/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Handcrafted Accessory</li>
+                    <li>Jaipur Blue Pottery</li>
+                    <li>L: 7cm | H: 4cm | W: 5cm</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Decorative paper Weight', 120)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
 
-<li>double as elegant decor</li>
-<li>enhancing</li>
-<li>aesthetics</li></p>
-<center><button onclick="addToCart('Brass Rabbit Paper Weights', 1258)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRd4QBfnegN3uKgh589jEXL9Kz_GzJQsoz4yxztK15x9eHGHxJQpMM1gBnl1xrOYxCm_cY2O9m61YXQm34q800yQem04nsbNsXuaMuM5O1zr5Y3gcg4wdqP&usqp=CAE" height="230" width="240"></center>
-<p><h3> Decorative paper Weight        </h3><br>
- Price<b> Rs 120/- </b>
- <b> Highlights:-</b>
-
-<li>Handcrafted Accessory</li>
-<li>Jaipur Blue Pottery</li>
-<li>L: 7cm H: 4cm W: 5cm</li></p>
-<center><button onclick="addToCart('Decorative paper Weight', 120)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div><div class="inline-div">
-<center><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR_igqgkKcgs7NyP7ElgiEGFD7MrRD_x9Lj1gNveUSIlZ2xGcaGtIBWeEk-7pwNmr0FC-Uv1Ym9suPypGYTqz9bzi-rp_LkoT7uRp6SqnqlQi20SufOIv03UA&usqp=CAE" height="230" width="240"></center>
-<p><h3> Cube Shaped Paper Weight Mould   </h3><br>
- Price <b>Rs 145/-</b>
- <b> Highlights:-</b>
-
-<li>decorative</li>
-<li>Handcrafted</li>
-<li>6.9 cm</li></p>
-<center><button onclick="addToCart('Cube Shaped Paper Weight Mould', 145)">Add to Cart</button> <button onclick="alert('your order has been placed!')">buy now</button></center>
-</div>
-</pre>
+        <!-- Product 8 -->
+        <div class="inline-div">
+            <div class="img-container">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR_igqgkKcgs7NyP7ElgiEGFD7MrRD_x9Lj1gNveUSIlZ2xGcaGtIBWeEk-7pwNmr0FC-Uv1Ym9suPypGYTqz9bzi-rp_LkoT7uRp6SqnqlQi20SufOIv03UA&usqp=CAE" alt="Cube Shaped Paper Weight Mould">
+            </div>
+            <div class="product-info">
+                <h3>Cube Shaped Paper Weight Mould</h3>
+                <p class="price">Price: <b>Rs 145/-</b></p>
+                <span class="highlight-title">Highlights:</span>
+                <ul>
+                    <li>Decorative intent</li>
+                    <li>Handcrafted build</li>
+                    <li>Dimension: 6.9 cm</li>
+                </ul>
+            </div>
+            <div class="btn-group">
+                <button onclick="addToCart('Cube Shaped Paper Weight Mould', 145)">Add to Cart</button> 
+                <button onclick="alert('your order has been placed!')">buy now</button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
